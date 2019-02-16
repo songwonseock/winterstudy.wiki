@@ -54,8 +54,15 @@ ElementType.TYPE_USE : 타입 선언
 Java8 부터 지원하며, 연속적으로 어노테이션을 선언할 수 있게 해줍니다.
 
 
-******** 예제
+***
 
-송원석
-[text](https://github.com/songwonseock/winterstudy/blob/master/java/annotaion.java)
-https://springframework.guru/gang-of-four-design-patterns/
+
+* 송원석
+어노테이션은 그냥 문서일 뿐이며, 자바에서 제공하는 리플렉션 기술과 결합이 됬을 때 기능으로써 활용할 수 있다.
+어노테이션은 코딩을 좀더 간결하게 해주며, 새로운 패턴을 제시해 줬으며, 기존 디자인패턴과 결합이 됬을 때 엄청 강력한 기능을 발휘할 것으로 보인다.
+
+* 심순우
+어노테이션은 기본값을 지정하거나, 제약조건을 얻는 용도로 사용 될 수 있다
+
+* 유희식
+어노테이션은 주석처럼 다른 개발자에서 정보를 제공하는 메타데이터일 수도 있고, 리플렉션을 통해 동적인 객체를 만들 수 있다.
